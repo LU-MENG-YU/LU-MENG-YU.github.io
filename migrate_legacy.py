@@ -12,7 +12,9 @@ def migrate(online=False):
     for name,expected in FILES.items():
         dest=DEST/name
         if dest.is_file():
-            if sha(dest.read_bytes())!=expected:raise RuntimeError(f'Archive has unexpected content: {dest}; will not overwrite.')
+            candidate = dest.read_bytes()
+            if expected not in {sha(candidate), sha(candidate.replace(b'\r\n', b'\n')), sha(candidate.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n'))}:
+                raise RuntimeError(f'Archive has unexpected content: {dest}; will not overwrite.')
             continue
         b=None
         local=ROOT/name
