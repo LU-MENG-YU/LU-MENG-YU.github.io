@@ -1,0 +1,20 @@
+{
+  "title": "2048",
+  "en": "2048 Game",
+  "type": "playground",
+  "description": "原版數字合併遊戲。",
+  "tags": [
+    "早期作品",
+    "遊戲"
+  ],
+  "visual": "game",
+  "status": "原版",
+  "order": 4,
+  "legacy": "2048.html",
+  "sections": [
+    [
+      "關於這個作品",
+      "保留初版的介面與程式碼。從新版介紹頁進入原始作品，不改寫原本的遊戲。"
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "游泳配速計算器",
+  "en": "Swim Pace Calculator",
+  "type": "tools",
+  "description": "輸入距離與時間，換算每 100 公尺配速及平均速度。",
+  "tags": [
+    "游泳",
+    "計算器"
+  ],
+  "visual": "swim",
+  "status": "可使用",
+  "order": 3,
+  "sections": [
+    [
+      "計算方式",
+      "每 100 公尺配速 = 總秒數 ÷ 距離 × 100；平均速度 = 距離 ÷ 總秒數。"
+    ]
+  ],
+  "interactive": "swim"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "PBEG",
+  "en": "Pokémon Ball Evolution Game",
+  "type": "playground",
+  "description": "早期開發的寶可夢球進化遊戲。",
+  "tags": [
+    "早期作品",
+    "遊戲"
+  ],
+  "visual": "orb",
+  "status": "原版",
+  "order": 6,
+  "legacy": "PBEG.html",
+  "sections": [
+    [
+      "關於這個作品",
+      "保留初版的介面與程式碼。從新版介紹頁進入原始作品，不改寫原本的遊戲。"
+    ]
+  ]
+}

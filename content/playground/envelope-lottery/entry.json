@@ -1,0 +1,20 @@
+{
+  "title": "自己的紅包自己抽",
+  "en": "Envelope Lottery",
+  "type": "playground",
+  "description": "早期紅包抽取互動作品。",
+  "tags": [
+    "早期作品",
+    "互動"
+  ],
+  "visual": "envelope",
+  "status": "原版",
+  "order": 7,
+  "legacy": "envelopelottery.html",
+  "sections": [
+    [
+      "關於這個作品",
+      "保留初版的介面與程式碼。從新版介紹頁進入原始作品，不改寫原本的遊戲。"
+    ]
+  ]
+}
