@@ -1,0 +1,36 @@
+{
+  "title": "Slide Studio",
+  "en": "AI-assisted Presentation Studio",
+  "type": "projects",
+  "description": "結合生成式 AI 與本地簡報編輯的工作台，支援逐頁製作、元素編輯、模板重用、素材管理及可編輯的 PowerPoint 匯出。",
+  "tags": [
+    "AI 協作",
+    "簡報製作",
+    "PowerPoint",
+    "桌面應用程式"
+  ],
+  "visual": "monitor",
+  "status": "持續開發",
+  "date": "2026-12-06",
+  "order": 2,
+  "sections": [
+    [
+      "這是什麼？",
+      "一套結合外部生成式 AI 與本地簡報製作流程的工具。不綁定特定 AI 模型，不需要設定 API，也不需要具備程式設計能力。"
+    ],
+    [
+      "主要功能",
+      "AI 逐頁協作、即時元素編輯、模板庫、跨專案素材管理、版本紀錄、簡報播放，以及可編輯的 PPTX 與 HTML 匯出。"
+    ],
+    [
+      "適用情境",
+      "學術研究、論文報告、課程簡報、教學教材，以及需要反覆修改與重用版型的簡報製作工作。"
+    ],
+    [
+      "目前版本",
+      "v2.3，支援免安裝 HTML 版與 Windows 桌面版建置。"
+    ]
+  ],
+  "read": "introduction.html",
+  "action": "尚未提供公開下載"
+}
