@@ -41,4 +41,9 @@ for name in FILES:
         href='legacy/original/'+name;dest.write_text(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={href}"><title>作品已移動</title><a href="{href}">開啟原版作品</a></html>',encoding='utf-8')
     else:shutil.copy2(DEST/name,dest)
 (OUT/'404.html').write_text('<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>找不到頁面</title><p>找不到這個頁面。<a href="/">返回首頁</a></p></html>',encoding='utf-8')
+shutil.copytree(
+    ROOT / 'Lab_Timer' / 'dist',
+    OUT / 'Lab_Timer',
+    dirs_exist_ok=True
+)
 print(f'Built {len(items)} entries with original archive.')

@@ -1,3 +1,5 @@
 dist/
+!Lab_Timer/dist/
+!Lab_Timer/dist/**
 __pycache__/
 *.pyc
