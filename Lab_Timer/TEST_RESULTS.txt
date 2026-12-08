@@ -1,0 +1,30 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lab-timer@1.1.0 test
+> node --test tests/*.test.js
+
+✔ all 36 packaged MP3 assets match manifest and are offline-cached (19.396408ms)
+✔ unlock waits for all decodes and playback only uses Web Audio (26.941121ms)
+✔ voice sequence and channel-specific cancel (5.250914ms)
+✔ custom decode and explicit interruption (5.985094ms)
+✔ corrupt packaged file prevents start, retry succeeds (9.402201ms)
+✔ EIMD nests 5 × 20, 4 rests, 10 sec preparation (3.428394ms)
+✔ no cumulative drift on delayed ticks (0.501638ms)
+✔ pause, resume, next while paused (0.500717ms)
+✔ manual gate, stopwatch, explicit confirm (0.296476ms)
+✔ quick timers remain independent and show overtime (0.405446ms)
+✔ invalid protocol rejected (0.346459ms)
+✔ end cue not cancelled by next phase (0.242697ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 192.634438
+
+36/36 bundled MP3 files decoded successfully by FFmpeg.
+JavaScript syntax checks: app.js, audio.js, sw.js passed.
+Browser smoke test could not run: the environment's Chromium executable is missing.
+Physical iOS/Safari audio output, PWA installation and offline reload remain unverified.
