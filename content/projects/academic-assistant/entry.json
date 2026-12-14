@@ -1,0 +1,26 @@
+{
+  "title": "Academic Assistant｜文獻閱讀與知識管理",
+  "en": "Academic Assistant",
+  "type": "projects",
+  "description": "整合 PDF 與 HTML 閱讀、畫記、全文搜尋、知識地圖及選配本地 AI 的 Windows 文獻工作區。",
+  "tags": [
+    "研究工具",
+    "知識管理",
+    "本地 AI",
+    "Windows"
+  ],
+  "visual": "monitor",
+  "status": "已發布",
+  "order": 3,
+  "sections": [
+    [
+      "系統介紹",
+      "將文獻、學習資料與個人筆記整合於本地工作區，支援閱讀、搜尋與關聯探索。"
+    ],
+    [
+      "使用方式",
+      "詳細功能及安裝方式請參閱完整介紹頁。目前此頁僅提供系統介紹。"
+    ]
+  ],
+  "read": "introduction.html"
+}
