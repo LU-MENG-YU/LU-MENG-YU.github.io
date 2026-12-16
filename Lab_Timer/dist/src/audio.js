@@ -60,7 +60,7 @@ export class AudioEngine{
  track(node,gain,channel,when,stop){node.connect(gain).connect(this.ctx.destination);this.nodes.set(node,channel);node.onended=()=>{this.nodes.delete(node);try{node.disconnect();gain.disconnect()}catch{}};node.start(when);if(stop)node.stop(stop)}
  tone(freq=660,when=0,len=.13,channel='protocol:beat',gain=1){
   if(this.muted)return true;if(!this.available())return this.fail('提示音未就緒');
-  const t=Math.max(this.ctx.currentTime,when||0),o=this.ctx.createOscillator(),g=this.ctx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0001,this.volume*.3*gain),t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+len);this.track(o,g,channel,t,t+len+.01);return true;
+  const t=Math.max(this.ctx.currentTime,when||0),o=this.ctx.createOscillator(),g=this.ctx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0001,this.volume*1*gain),t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+len);this.track(o,g,channel,t,t+len+.01);return true;
  }
  play(cue,profile='inherit',channel='protocol:voice',when=0){
   if(this.muted||cue==='none'||cue==null)return true;profile=profile==='inherit'?this.profile:profile;

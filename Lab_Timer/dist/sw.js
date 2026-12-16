@@ -1,4 +1,4 @@
-const CACHE='lab-timer-v1.1:'+new URL(self.registration.scope).pathname;
+const CACHE='lab-timer-v1.1.1:'+new URL(self.registration.scope).pathname;
 const FILES=[
   "./",
   "./index.html",
